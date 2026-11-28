@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {}
+
+@layer components {}
+
+@layer utilities {
+  .container {
+    width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1206px;
+  }
+}
