@@ -21,7 +21,7 @@ export const dummyBookmarks: CardType[] = [
         id: 3,
         title: 'Dribbble - Design Inspiration',
         url: 'https://dribbble.com',
-        description: 'Discover the world’s top designers & creative professionals.',
+        description: "Discover the world's top designers & creative professionals.",
         category: 'Design',
         isFavorite: true,
     },
